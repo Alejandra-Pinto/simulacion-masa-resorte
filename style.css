@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif; 
+    padding: 20px;
+}
+
+/* Canvas con tamaño responsivo y borde */
+canvas {
+    border: 1px solid #000;
+    width: 100%;  /* El canvas se ajustará al ancho del contenedor */
+    height: auto; /* Mantiene la proporción del canvas */
+}
+
+.contenedor {
+    width: 100%;
+    height: 500px;
+    margin-bottom: 20px;
+    display: flex;
+    /*border: 1px solid #000; /* Arreglado para mostrar el borde */
+    justify-content: space-between; /* Espacio entre el formulario y el canvas */
+}
+
+.contenedor .input-field {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 350px;
+}
+
+.subContenedor1 {
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+.contenedorEcuacion {
+    display: flex;
+    flex-direction: column;
+    width: 100%; /* El ancho es 100% del contenedor padre */
+    max-width: 800px; /* Máximo ancho para el canvas */
+    margin-left: 70px;
+    height: auto; /* Ajuste automático de altura */
+}
+
+.SeleccionEcuacion {
+    display: flex;
+    flex-direction: column;
+    width: 90%; 
+    height: 50px;
+}
+
+.SeleccionEcuacion select {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.resultadosEcuaciones {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.spanConstantes {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-field input, .input-field select {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    display: block;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos para el modo oscuro */
+@media (prefers-color-scheme: dark) {
+    body.dark-mode {
+        background-color: #333333;
+        color: #ffffff;
+    }
+
+    .dark-mode a {
+        color: white;
+    }
+
+    img {
+        opacity: 0.75;
+        transition: opacity 0.5s ease-in-out;
+    }
+
+    img:hover {
+        opacity: 1;
+    }
+}
